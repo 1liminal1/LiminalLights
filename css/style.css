@@ -26,7 +26,7 @@
   --radius-sm: 8px;
   --shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.7);
 
-  --nav-h: 80px;
+  --nav-h: 96px;
   --container: 1200px;
   --gutter: clamp(1rem, 4vw, 2rem);
   --section: clamp(4rem, 9vw, 7rem);
@@ -225,7 +225,7 @@ strong { color: var(--text); font-weight: 600; }
   padding: 0 var(--gutter);
 }
 
-.nav-logo img { height: 68px; width: auto; }
+.nav-logo img { height: 84px; width: auto; }
 
 .nav-links {
   display: flex;
@@ -705,8 +705,8 @@ section { padding: var(--section) 0; position: relative; }
 }
 
 @media (max-width: 860px) {
-  :root { --nav-h: 64px; }
-  .nav-logo img { height: 50px; }
+  :root { --nav-h: 72px; }
+  .nav-logo img { height: 60px; }
   .nav-toggle { display: flex; order: 3; }
   .nav-links {
     position: fixed;
