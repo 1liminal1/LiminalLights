@@ -225,7 +225,7 @@ strong { color: var(--text); font-weight: 600; }
   padding: 0 var(--gutter);
 }
 
-.nav-logo img { height: 60px; width: auto; }
+.nav-logo img { height: 68px; width: auto; }
 
 .nav-links {
   display: flex;
@@ -706,7 +706,7 @@ section { padding: var(--section) 0; position: relative; }
 
 @media (max-width: 860px) {
   :root { --nav-h: 64px; }
-  .nav-logo img { height: 48px; }
+  .nav-logo img { height: 50px; }
   .nav-toggle { display: flex; order: 3; }
   .nav-links {
     position: fixed;
